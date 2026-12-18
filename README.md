@@ -1,0 +1,2 @@
+# FruitCraftMineAssistant
+FruitCraft Mine Assistant
